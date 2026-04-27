@@ -1,0 +1,36 @@
+.glass-background{
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    margin-top: 400px;
+    box-shadow: inset  0px 2px rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(2px);
+}
+.glass-menu{
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    margin: 10px 1px;
+    height: 50px;
+    box-shadow: inset  0px 2px rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(2px);
+    padding: 7px;
+    padding-left: 50px;
+}
+body{
+    background-image: url(wp4427947-peak-of-summer-wallpapers.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: rgb(235, 92, 92);
+    height: 56vh;
+}
+.btn-primary{
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(144, 238, 144, 0.6);
+    color: rgb(255, 84, 84);
+    margin: 0;
+}
+.btn-primary:hover{
+    border: none;
+    background-color: rgb(93, 146, 93);
+    color: rgb(255, 84, 84);
+}
